@@ -33,7 +33,7 @@ D.N. Agencies
 GSTIN: 06AALPC8686K1Z5
 Hisar Road, Near Sharda Palace, Sirsa, Haryana
 Subash Chander
-+91 75339 43719
++91 7428228874
 dnsons9899@gmail.com
 
 DEPLOYMENT
